@@ -49,7 +49,7 @@
 ## 项目结构 (Project Structure)
 
 ```text
-neon-protocol/
+astrafract/
 ├── Assets/
 │   ├── characters/          # 玩家、敌人与 Boss 精灵图表
 │   ├── dialogues/           # 打字机对话文字系统

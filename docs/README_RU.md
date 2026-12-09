@@ -49,7 +49,7 @@
 ## Структура проекта (Project Structure)
 
 ```text
-neon-protocol/
+astrafract/
 ├── Assets/
 │   ├── characters/          # Спрайты персонажа, врагов и босса
 │   ├── dialogues/           # Система вывода диалогов в стиле печатной машинки

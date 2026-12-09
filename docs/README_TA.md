@@ -49,7 +49,7 @@
 ## திட்டக் கட்டமைப்பு (Project Structure)
 
 ```text
-neon-protocol/
+astrafract/
 ├── Assets/
 │   ├── characters/          # பிளேயர், எதிரி மற்றும் பாஸ் ஸ்ப்ரைட்ஷீட்கள்
 │   ├── dialogues/           # தட்டச்சுப்பொறி உரையாடல் வெளிப்படுத்தும் அமைப்பு

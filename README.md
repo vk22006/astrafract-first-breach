@@ -49,7 +49,7 @@ English | [தமிழ்](docs/README_TA.md) | [简体中文](docs/README_ZH.m
 ## Project Structure
 
 ```text
-neon-protocol/
+astrafract/
 ├── Assets/
 │   ├── characters/          # Player, enemy, and boss spritesheets
 │   ├── dialogues/           # Typewriter dialogue reveal system

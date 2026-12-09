@@ -49,7 +49,7 @@
 ## Struktur Proyek (Project Structure)
 
 ```text
-neon-protocol/
+astrafract/
 ├── Assets/
 │   ├── characters/          # Spritesheet pemain, musuh, dan boss
 │   ├── dialogues/           # Sistem dialog animasi teks mesin tik

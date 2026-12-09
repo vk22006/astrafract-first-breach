@@ -49,7 +49,7 @@
 ## प्रोजेक्ट संरचना (Project Structure)
 
 ```text
-neon-protocol/
+astrafract/
 ├── Assets/
 │   ├── characters/          # खिलाड़ी, दुश्मन और बॉस के स्प्राइटशीट
 │   ├── dialogues/           # टाइपराइटर संवाद प्रकटीकरण प्रणाली
