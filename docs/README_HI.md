@@ -1,8 +1,8 @@
-# नियॉन प्रोटोकॉल (Neon Protocol)
+# Astrafract: The First Breach (एस्ट्राफ्रैक्ट)
 
 [English](../README.md) | [தமிழ்](README_TA.md) | [简体中文](README_ZH.md) | हिंदी | [Bahasa Indonesia](README_ID.md) | [Русский](README_RU.md)
 
-Godot 4.7.1 Mono (C# और GDScript) द्वारा निर्मित एक 2D टॉप-डाउन साइंस-फिक्शन (sci-fi) सर्वाइवल शूटर गेम।
+**Astrafract: The First Breach** (संक्षेप में *Astrafract*) Godot 4.7.1 Mono (C# और GDScript) द्वारा निर्मित एक 2D टॉप-डाउन साइंस-फिक्शन (sci-fi) सर्वाइवल शूटर गेम है।
 
 ![Main Menu](img/main_menu.png)
 ![Gameplay](img/gameplay.png)
