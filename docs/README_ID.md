@@ -1,8 +1,8 @@
-# Neon Protocol
+# Astrafract: The First Breach
 
 [English](../README.md) | [தமிழ்](README_TA.md) | [简体中文](README_ZH.md) | [हिंदी](README_HI.md) | Bahasa Indonesia | [Русский](README_RU.md)
 
-Sebuah game top-down sci-fi survival shooter 2D yang dibangun menggunakan Godot 4.7.1 Mono (C# & GDScript).
+**Astrafract: The First Breach** (disingkat *Astrafract*) adalah sebuah game top-down sci-fi survival shooter 2D yang dibangun menggunakan Godot 4.7.1 Mono (C# & GDScript).
 
 ![Main Menu](img/main_menu.png)
 ![Gameplay](img/gameplay.png)
