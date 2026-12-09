@@ -1,8 +1,8 @@
-# Neon Protocol (Неон Протокол)
+# Astrafract: The First Breach
 
 [English](../README.md) | [தமிழ்](README_TA.md) | [简体中文](README_ZH.md) | [हिंदी](README_HI.md) | [Bahasa Indonesia](README_ID.md) | Русский
 
-2D научно-фантастический шутер с видом сверху (top-down survival shooter), разработанный на движке Godot 4.7.1 Mono (C# и GDScript).
+**Astrafract: The First Breach** (сокращённо *Astrafract*) — 2D научно-фантастический шутер с видом сверху (top-down survival shooter), разработанный на движке Godot 4.7.1 Mono (C# и GDScript).
 
 ![Main Menu](img/main_menu.png)
 ![Gameplay](img/gameplay.png)
