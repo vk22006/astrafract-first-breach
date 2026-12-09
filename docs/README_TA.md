@@ -1,8 +1,8 @@
-# நியான் புரோட்டோகால் (Neon Protocol)
+# Astrafract: The First Breach (ஆஸ்ட்ராஃப்ராக்ட்)
 
 [English](../README.md) | தமிழ் | [简体中文](README_ZH.md) | [हिंदी](README_HI.md) | [Bahasa Indonesia](README_ID.md) | [Русский](README_RU.md)
 
-Godot 4.7.1 Mono (C# & GDScript) கொண்டு உருவாக்கப்பட்ட 2D டாப்-டவுன் அறிவியல் புனைகதை (sci-fi) சர்வைவல் ஷூட்டர் விளையாட்டு.
+**Astrafract: The First Breach** (*Astrafract*) என்பது Godot 4.7.1 Mono (C# & GDScript) கொண்டு உருவாக்கப்பட்ட 2D டாப்-டவுன் அறிவியல் புனைகதை (sci-fi) சர்வைவல் ஷூட்டர் விளையாட்டு.
 
 ![Main Menu](img/main_menu.png)
 ![Gameplay](img/gameplay.png)
