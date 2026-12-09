@@ -1,8 +1,8 @@
-# 霓虹协议 (Neon Protocol)
+# Astrafract: The First Breach
 
 [English](../README.md) | [தமிழ்](README_TA.md) | 简体中文 | [हिंदी](README_HI.md) | [Bahasa Indonesia](README_ID.md) | [Русский](README_RU.md)
 
-基于 Godot 4.7.1 Mono（C# 与 GDScript）开发的 2D 自顶向下科幻生存射击游戏。
+**Astrafract: The First Breach**（简称 *Astrafract*）是一款基于 Godot 4.7.1 Mono（C# 与 GDScript）开发的 2D 自顶向下科幻生存射击游戏。
 
 ![Main Menu](img/main_menu.png)
 ![Gameplay](img/gameplay.png)
